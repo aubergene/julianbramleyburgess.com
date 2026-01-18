@@ -12,3 +12,6 @@ export const exhibitions = exhibitionRows.map((row) => {
 		city: row.city,
 	};
 });
+
+export const exhibitions_by_work = (workName: string) =>
+	exhibitions.filter((e) => e.work === workName);
