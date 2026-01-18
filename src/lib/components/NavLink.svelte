@@ -10,11 +10,24 @@
 
 	let { href, target, children }: Props = $props();
 
-	let active = $derived(page.url.pathname === href);
+	let active = $derived(page.url.pathname === href || page.url.pathname.startsWith(href + '/'));
 </script>
 
-{#if active}
-	{@render children()}
-{:else}
-	<a {href} class={{ contrast: active }} {target}>{@render children()}</a>
-{/if}
+<a {href} {target} class:active>{@render children()}</a>
+
+<style>
+	a {
+		color: inherit;
+		text-decoration: none;
+		transition: color 0.2s;
+	}
+
+	a:hover {
+		color: var(--color-link);
+	}
+
+	a.active {
+		color: var(--color-link);
+		font-weight: var(--font-weight-normal);
+	}
+</style>
