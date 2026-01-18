@@ -8,7 +8,7 @@
 </script>
 
 <section class="container">
-	<h2>Exhibitions</h2>
+	<h2>Selected Exhibitions</h2>
 
 	<div class="grid-year">
 		{#each exhibitionsByYear as [year, exhibitions]}
