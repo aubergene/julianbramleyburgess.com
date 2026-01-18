@@ -16,7 +16,7 @@
 						<div class="work-card-thumb">
 							{#if lead_img}
 								<!-- @ts-expect-error: enhanced-img types don't fully account for import.meta.glob -->
-								<enhanced:img src={lead_img.default} alt={slug} />
+								<enhanced:img src={lead_img.default} alt={slug} loading="lazy" decoding="async" />
 							{/if}
 						</div>
 						<div class="work-card-details">
