@@ -4,7 +4,7 @@
 
 <nav class="container">
 	<ul>
-		<li><NavLink href="/"><strong>Julian Bramley Burgess</strong></NavLink></li>
+		<li><a href="/"><strong>Julian Bramley Burgess</strong></a></li>
 	</ul>
 	<ul>
 		<li><NavLink href="/">About</NavLink></li>

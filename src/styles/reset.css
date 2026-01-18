@@ -88,8 +88,12 @@ img {
 /* Header & Footer */
 
 header {
-	border-bottom: 1px solid var(--color-border);
 	margin-bottom: var(--space-lg);
+}
+
+header .container {
+	border-bottom: 1px solid var(--color-border);
+	padding-bottom: var(--space-md);
 }
 
 footer {
