@@ -16,6 +16,7 @@
 		<div>
 			{#each work_images as img, i}
 				<div class="img">
+					<!-- @ts-expect-error: enhanced-img types don't fully account for import.meta.glob -->
 					<enhanced:img src={img.default} alt="{work.name} {i}" />
 				</div>
 			{/each}

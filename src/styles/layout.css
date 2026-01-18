@@ -1,0 +1,69 @@
+/* Reusable Layout Components */
+
+.container {
+	max-width: var(--max-container-width);
+	margin-left: auto;
+	margin-right: auto;
+	padding-left: var(--space-md);
+	padding-right: var(--space-md);
+	width: 100%;
+}
+
+.section {
+	padding: var(--space-lg) 0;
+}
+
+.section:first-child {
+	padding-top: 0;
+}
+
+/* Grid Layout */
+
+.grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: var(--space-lg);
+	align-items: center;
+}
+
+@media (max-width: 640px) {
+	.grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+.grid-year {
+	display: grid;
+	grid-template-columns: 4rem 1fr;
+	gap: 0 var(--space-xl);
+	margin-bottom: var(--space-lg);
+}
+
+@media (max-width: 640px) {
+	.grid-year {
+		grid-template-columns: 1fr;
+		gap: var(--space-md);
+	}
+}
+
+/* Spacing Utilities */
+
+.mb-xs {
+	margin-bottom: var(--space-xs);
+}
+
+.mb-sm {
+	margin-bottom: var(--space-sm);
+}
+
+.mb-md {
+	margin-bottom: var(--space-md);
+}
+
+.mb-lg {
+	margin-bottom: var(--space-lg);
+}
+
+.mb-xl {
+	margin-bottom: var(--space-xl);
+}

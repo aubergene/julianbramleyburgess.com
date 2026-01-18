@@ -8,13 +8,14 @@
 
 <style>
 	footer {
-		border-top: 1px solid #ddd;
-		margin-top: 3em;
-		padding-top: 1em;
+		border-top: 1px solid var(--color-border);
+		margin-top: var(--space-xl);
+		padding-top: var(--space-lg);
 	}
 	p {
-		font-size: smaller;
+		font-size: var(--font-size-sm);
 		text-transform: uppercase;
-		color: var(--pico-muted-color);
+		color: var(--color-text-muted);
+		margin: 0;
 	}
 </style>

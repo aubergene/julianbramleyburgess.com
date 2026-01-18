@@ -12,22 +12,22 @@
 
 	<div class="grid-year">
 		{#each exhibitionsByYear as [year, exhibitions]}
-			<div>{year}</div>
+			<div class="year-label">{year}</div>
 			<div>
 				{#each exhibitions as e}
-					<div class="item">
-						<span class="work">
+					<article class="exhibition-item">
+						<span class="exhibition-work">
 							<LinkMaybe href={e.work_url}>{e.work}</LinkMaybe>
 						</span>
-						<span class="dash" class:hidden={!e.show_name}>—</span>
-						<span class="show">
+						<span class="exhibition-dash" class:hidden={!e.show_name}>—</span>
+						<span class="exhibition-show">
 							<LinkMaybe href={e.show_url}>{e.show_name}</LinkMaybe>
 						</span>
-						<span class="location">
+						<span class="exhibition-location">
 							<LinkMaybe href={e.location_url}>{e.location}</LinkMaybe>
 							{e.city}
 						</span>
-					</div>
+					</article>
 				{/each}
 			</div>
 		{/each}
@@ -36,32 +36,24 @@
 	<h2>Education</h2>
 
 	<div class="grid-year">
-		<div>2020</div>
-		<div>MA — Computational Arts — Goldsmiths, University of London</div>
-		<div>2000</div>
-		<div>BSc — Computater Science — King's College, University of London</div>
+		<div class="year-label">2020</div>
+		<div>
+			<article class="exhibition-item">
+				MA — Computational Arts — Goldsmiths, University of London
+			</article>
+		</div>
+		<div class="year-label">2000</div>
+		<div>
+			<article class="exhibition-item">
+				BSc — Computer Science — King's College, University of London
+			</article>
+		</div>
 	</div>
 </section>
 
 <style>
-	.grid-year {
-		display: grid;
-		gap: 0 3em;
-		grid-template-columns: 4em auto;
-		margin-bottom: 2em;
-	}
-	.item {
-		margin-bottom: 0.75em;
-	}
-	.item:last-child {
-		margin-bottom: 2em;
-	}
-	.location {
-		display: block;
-		color: var(--pico-muted-color);
-		font-size: smaller;
-	}
-	.dash.hidden {
-		visibility: hidden;
+	.year-label {
+		font-weight: var(--font-weight-normal);
+		color: var(--color-text-muted);
 	}
 </style>
