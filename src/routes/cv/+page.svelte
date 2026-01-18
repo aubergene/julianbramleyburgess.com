@@ -52,8 +52,16 @@
 </section>
 
 <style>
+	.grid-year {
+		align-items: start;
+	}
+
 	.year-label {
 		font-weight: var(--font-weight-normal);
 		color: var(--color-text-muted);
+	}
+
+	:global(.grid-year > div:nth-child(2n)) {
+		margin-bottom: var(--space-xl);
 	}
 </style>
