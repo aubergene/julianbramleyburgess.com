@@ -1,5 +1,5 @@
 <section class="container">
-	<div class="grid">
+	<div class="grid home-grid">
 		<div>
 			<enhanced:img
 				src="$lib/assets/julian-bramley-burgess-1024.jpg"
@@ -15,3 +15,9 @@
 		</div>
 	</div>
 </section>
+
+<style>
+	.home-grid {
+		align-items: start;
+	}
+</style>
