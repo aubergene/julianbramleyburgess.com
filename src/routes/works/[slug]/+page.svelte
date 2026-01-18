@@ -12,6 +12,7 @@
 			<h2>{work.name}</h2>
 			<p>
 				{work.year}<br />
+				<span class="media-label">{work.media}</span><br />
 				{work.parts}
 			</p>
 
@@ -47,6 +48,11 @@
 <style>
 	.work-grid {
 		align-items: start;
+	}
+
+	.media-label {
+		color: var(--color-text-muted);
+		font-size: var(--font-size-sm);
 	}
 
 	.img {
