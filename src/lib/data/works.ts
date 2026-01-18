@@ -9,6 +9,7 @@ interface Work {
 	slug: string;
 	parts: string;
 	description: string;
+	media: string;
 	images: Picture[];
 }
 
@@ -39,6 +40,7 @@ export const works: Work[] = workRows.map((row) => {
 		name: row.name,
 		parts: row.parts,
 		description: row.description,
+		media: row.media,
 		images,
 	};
 });
