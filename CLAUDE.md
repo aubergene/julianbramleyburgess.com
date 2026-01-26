@@ -16,11 +16,53 @@ A personal artist portfolio website built with SvelteKit following the **CSS Zen
 
 ```
 src/styles/
-  tokens.css           # Design tokens (colors, spacing, typography scales)
-  reset.css            # HTML resets, base typography
-  components.css       # Reusable components (.work-card, .exhibition-item, etc.)
-  layout.css           # Layout utilities (.container, grids, spacing)
+  tokens.css                # Default design tokens
+  reset.css                 # Default HTML resets & typography
+  components.css            # Default components
+  layout.css                # Default layout utilities
+
+  tokens-brutalist.css      # Brutalist theme tokens
+  reset-brutalist.css       # Brutalist typography & resets
+  components-brutalist.css  # Brutalist component styling
+  layout-brutalist.css      # Brutalist layout
 ```
+
+## Theme System
+
+This site supports multiple complete themes. To switch themes, replace the imports in `app.scss`:
+
+**Default theme:**
+
+```scss
+@import './styles/tokens.css';
+@import './styles/reset.css';
+@import './styles/layout.css';
+@import './styles/components.css';
+```
+
+**Brutalist theme:**
+
+```scss
+@import './styles/tokens-brutalist.css';
+@import './styles/reset-brutalist.css';
+@import './styles/layout-brutalist.css';
+@import './styles/components-brutalist.css';
+```
+
+### Creating New Themes
+
+1. Create four new files: `tokens-[name].css`, `reset-[name].css`, `layout-[name].css`, `components-[name].css`
+2. Update `src/app.scss` to import the new theme files
+3. All HTML remains unchanged - only CSS varies
+
+### Brutalist Theme Features
+
+- **Dark aesthetic** - Near-black background with white text
+- **Monospace typography** - Courier New for authenticity
+- **Raw styling** - No rounded corners, bold borders
+- **High contrast** - Strong visual hierarchy
+- **Uppercase headings** - Letters-spaced, aggressive typography
+- **Interactive feedback** - Hover states with displacement and visual effects
 
 ## Design Token System
 
