@@ -1,0 +1,48 @@
+/* Brutalist Design Tokens - Dark, Bold, Minimal */
+
+:root {
+	/* Colors - Monochromatic greys with high contrast */
+	--color-primary: #ffffff;
+	--color-text: #f5f5f5;
+	--color-text-muted: #999999;
+	--color-bg: #0a0a0a;
+	--color-bg-secondary: #1a1a1a;
+	--color-border: #333333;
+	--color-link: #ffffff;
+	--color-link-hover: #cccccc;
+
+	/* Spacing Scale - More dramatic */
+	--space-xs: 0.25rem;
+	--space-sm: 0.5rem;
+	--space-md: 1rem;
+	--space-lg: 2rem;
+	--space-xl: 4rem;
+
+	/* Typography - Bold and prominent */
+	--font-sans: 'Courier New', monospace;
+	--font-heading: 'Arial Black', 'Helvetica Neue', Helvetica, sans-serif;
+	--font-size-base: 1rem;
+	--font-size-sm: 0.875rem;
+	--font-size-lg: 2rem;
+	--font-size-xl: 3rem;
+	--font-size-2xl: 5rem;
+	--font-weight-light: 400;
+	--font-weight-normal: 900;
+	--line-height-tight: 1.1;
+	--line-height-normal: 1.5;
+
+	/* Border Radius - No rounded corners for brutalism */
+	--radius-sm: 0;
+	--radius-md: 0;
+	--radius-lg: 0;
+
+	/* Sizing */
+	--max-container-width: 70rem;
+}
+
+/* Dark Mode - Already dark, keep as is */
+@media (prefers-color-scheme: dark) {
+	:root {
+		/* No changes needed - already brutalist dark */
+	}
+}
