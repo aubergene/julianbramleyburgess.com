@@ -1,0 +1,1 @@
+var e=`Julian Bramley Burgess`,t=`hello@julianbramleyburgess.com`;function n(e,t={}){let n={word_connector:`, `,last_word_connector:` and `,two_words_connector:` and `,...t};return e=r(e),e.length<2?e:e.length==2?e.join(n.two_words_connector):e.slice(0,-2).join(n.word_connector)+n.last_word_connector+e.at(-1)}function r(e){return e.filter(e=>e!=null)}export{e as n,n as r,t};

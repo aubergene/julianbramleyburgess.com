@@ -1,0 +1,1 @@
+import{A as e,I as t,S as n,_ as r,d as i,g as a,l as o,r as s,v as c,x as l,z as u}from"./CMrg69ck.js";var d=c(`<a><!></a>`);function f(c,f){var p=r(),m=n(p),h=n=>{var r=d(),o=l(r);i(o,()=>f.children??t),u(r),e(()=>{s(r,`href`,f.href),s(r,`target`,f.target)}),a(n,r)},g=e=>{var o=r(),s=n(o);i(s,()=>f.children??t),a(e,o)};o(m,e=>{f.href?e(h):e(g,-1)}),a(c,p)}export{f as t};
