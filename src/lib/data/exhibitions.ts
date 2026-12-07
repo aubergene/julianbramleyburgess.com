@@ -1,4 +1,4 @@
-import exhibitionRows from '$lib/data/exhibitions.csv';
+import exhibitionRows from '#lib/data/exhibitions.csv';
 
 export const exhibitions = exhibitionRows.map((row) => {
 	return {

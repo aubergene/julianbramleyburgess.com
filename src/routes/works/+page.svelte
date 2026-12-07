@@ -15,8 +15,7 @@
 					<a href="/works/{slug}" class="work-card" title={name}>
 						<div class="work-card-thumb">
 							{#if lead_img}
-								<!-- @ts-expect-error: enhanced-img types don't fully account for import.meta.glob -->
-								<enhanced:img src={lead_img.default} alt={slug} loading="lazy" decoding="async" />
+								<enhanced:img src={lead_img} alt={slug} loading="lazy" decoding="async" />
 							{/if}
 						</div>
 						<div class="work-card-details">
@@ -72,7 +71,7 @@
 		border-radius: var(--radius-md);
 	}
 
-	.work-card-thumb img {
+	.work-card-thumb :global(img) {
 		width: 100%;
 		height: 100%;
 		object-fit: cover;

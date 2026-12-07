@@ -1,22 +1,21 @@
 import { minify } from 'html-minifier-terser';
-import { dev, building } from '$app/environment';
+import { dev, building } from '$app/env';
 
 const minification_options = {
 	collapseWhitespace: true,
 	collapseInlineTagWhitespace: true,
 	removeComments: true,
 	minifyCSS: true,
-	minifyJS: true
+	minifyJS: true,
 };
 
+/** @type {import('@sveltejs/kit/hooks').Handle} */
 export async function handle({ event, resolve }) {
-	let response = resolve(event);
-
 	if (!dev && building) {
-		response = await resolve(event, {
-			transformPageChunk: ({ html }) => minify(html, minification_options)
+		return resolve(event, {
+			transformPageChunk: ({ html }) => minify(html, minification_options),
 		});
 	}
 
-	return response;
+	return resolve(event);
 }

@@ -1,5 +1,5 @@
-import { work_by_slug, images_by_slug } from '$lib/data/works.js';
-import { exhibitions_by_work } from '$lib/data/exhibitions.js';
+import { work_by_slug, images_by_slug } from '#lib/data/works.js';
+import { exhibitions_by_work } from '#lib/data/exhibitions.js';
 import { error } from '@sveltejs/kit';
 import type { PageServerLoad } from './$types';
 

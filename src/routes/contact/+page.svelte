@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { email } from '$lib/js/helpers.js';
+	import { email } from '#lib/js/helpers.js';
 </script>
 
 <section class="container">

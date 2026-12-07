@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { groups } from 'd3-array';
-	import LinkMaybe from '$lib/components/LinkMaybe.svelte';
+	import LinkMaybe from '#lib/components/LinkMaybe.svelte';
 
 	let { data } = $props();
 

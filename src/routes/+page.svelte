@@ -2,7 +2,7 @@
 	<div class="grid home-grid">
 		<div>
 			<enhanced:img
-				src="$lib/assets/julian-bramley-burgess-1024.jpg"
+				src="#lib/assets/julian-bramley-burgess-1024.jpg"
 				alt="Julian Bramley Burgess"
 			/>
 		</div>

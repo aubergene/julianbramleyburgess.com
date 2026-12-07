@@ -1,4 +1,4 @@
-import { works } from '$lib/data/works.js';
+import { works } from '#lib/data/works.js';
 import { groups } from 'd3-array';
 
 import type { PageServerLoad } from './$types';

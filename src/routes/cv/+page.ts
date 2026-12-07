@@ -1,4 +1,4 @@
-import { exhibitions } from '$lib/data/exhibitions';
+import { exhibitions } from '#lib/data/exhibitions.js';
 import type { PageLoad } from './$types';
 
 export const load: PageLoad = () => {

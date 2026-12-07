@@ -1,7 +1,7 @@
-import workRows from '$lib/data/works.csv';
-import { slugify } from '$lib/js/helpers.js';
+import workRows from '#lib/data/works.csv';
+import { slugify } from '#lib/js/helpers.js';
 import { basename } from 'path';
-import type { Picture } from 'vite-imagetools';
+import type { Picture } from '@sveltejs/enhanced-img';
 
 interface Work {
 	year: number;
@@ -13,7 +13,7 @@ interface Work {
 	images: Picture[];
 }
 
-const work_images: Record<string, Picture> = import.meta.glob(
+const work_images: Record<string, { default: Picture }> = import.meta.glob(
 	'/src/lib/assets/works/*.{jpeg,jpg}',
 	{
 		eager: true,
@@ -24,7 +24,7 @@ const work_images: Record<string, Picture> = import.meta.glob(
 );
 
 const work_images_by_path = Object.entries(work_images).map(
-	([path, img]) => [basename(path), img] as const,
+	([path, img]) => [basename(path), img.default] as const,
 );
 
 export const images_by_slug = (slug: string) =>

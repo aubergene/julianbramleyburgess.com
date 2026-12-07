@@ -174,6 +174,6 @@ When implementing theme switching:
 
 ## Development Commands
 
-- `npm run dev` - Start dev server
-- `npm run build` - Build for production
-- `npm run check` - Type check and lint
+- `pnpm dev` - Start dev server
+- `pnpm build` - Build for production
+- `pnpm check` - Type check and lint

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import LinkMaybe from '$lib/components/LinkMaybe.svelte';
+	import LinkMaybe from '#lib/components/LinkMaybe.svelte';
 
 	let { data } = $props();
 
@@ -37,8 +37,7 @@
 		<div>
 			{#each work_images as img, i}
 				<div class="img">
-					<!-- @ts-expect-error: enhanced-img types don't fully account for import.meta.glob -->
-					<enhanced:img src={img.default} alt="{work.name} {i}" loading="lazy" decoding="async" />
+					<enhanced:img src={img} alt="{work.name} {i}" loading="lazy" decoding="async" />
 				</div>
 			{/each}
 		</div>

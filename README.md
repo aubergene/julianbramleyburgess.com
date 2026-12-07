@@ -3,5 +3,5 @@
 ## How to publish
 
 ```sh
-npm run publish
+pnpm run publish
 ```
